@@ -1,0 +1,142 @@
+/* --- Paleta Tropical Actualizada --- */
+:root {
+    --bg-dark-sea: #04101a;
+    --accent-turq: #00e5ff;
+    --accent-sand: #f1e4c3;
+    --text-main: #f0f0f0;
+    --text-muted: #a0b0c0;
+    --glass-bg: rgba(255, 255, 255, 0.03);
+    --glass-border: rgba(0, 229, 255, 0.15);
+    --transition-smooth: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark-sea);
+    color: var(--text-main);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.tropical-bg {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    z-index: -1;
+    background-image: 
+        radial-gradient(circle at 15% 25%, rgba(0, 229, 255, 0.07) 0%, transparent 35%),
+        radial-gradient(circle at 85% 75%, rgba(241, 228, 195, 0.05) 0%, transparent 35%);
+    background-size: cover;
+}
+
+header {
+    padding: 80px 20px 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-card { text-align: center; }
+
+.avatar-frame {
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    padding: 6px;
+    background: linear-gradient(135deg, var(--accent-turq), var(--accent-sand));
+    box-shadow: 0 0 30px rgba(0, 229, 255, 0.3);
+    overflow: hidden;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+h1 {
+    font-size: 2.4rem;
+    background: linear-gradient(to right, #fff, var(--accent-sand));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nickname {
+    color: var(--accent-turq);
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 0 25px 100px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+    color: var(--accent-sand);
+    letter-spacing: 5px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+}
+
+/* --- La Tarjeta como Link --- */
+.glass-card {
+    text-decoration: none; /* Quita el subrayado de todo el bloque */
+    display: block; /* Ocupa todo el espacio */
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 45px 35px;
+    transition: var(--transition-smooth);
+    cursor: pointer;
+}
+
+.glass-card:hover {
+    transform: translateY(-12px);
+    border-color: rgba(0, 229, 255, 0.5);
+    background: rgba(255, 255, 255, 0.07);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.glass-card h3 {
+    color: var(--accent-sand);
+    font-size: 1.6rem;
+    margin-bottom: 18px;
+    transition: var(--transition-smooth);
+}
+
+.glass-card:hover h3 {
+    color: #fff;
+}
+
+.glass-card p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--text-muted);
+}
+
+footer {
+    text-align: center;
+    padding: 50px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.tropical-footer { color: var(--accent-turq); margin-top: 8px; }

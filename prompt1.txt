@@ -1,0 +1,13 @@
+Rol: Actúa como un experto en Diseño y Desarrollador.
+
+
+
+    Diseña con una paleta de colores tropical.
+
+    Las tarjetas de los proyectos deben tener un efecto que las eleve ligeramente.
+
+    El diseño debe ser totalmente responsive para dispositivos móviles.
+
+    Incluye un estilo circular para la imagen de perfil del autor.
+
+    Estiliza los botones de enlace para que parezcan modernos con bordes redondeados y transiciones suaves.
